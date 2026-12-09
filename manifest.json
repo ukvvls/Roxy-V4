@@ -1,0 +1,21 @@
+{
+  "name": "ROXY V4 — نظام المذاكرة للثانوية العامة (علمي علوم وأدبي)",
+  "short_name": "ROXY",
+  "description": "نظام المذاكرة للثانوية العامة المصرية 2026/2027 — علمي علوم وأدبي مع التأسيس والمراجعة المتباعدة",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ECEEF5",
+  "theme_color": "#007AFF",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
